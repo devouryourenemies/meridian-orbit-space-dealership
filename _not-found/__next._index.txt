@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[9249,[],""]
+3:I[101,[],""]
+4:I[4034,["298","static/chunks/298-3c091c4962abf707.js","177","static/chunks/app/layout-11d6678eb1825bc4.js"],"Toaster"]
+5:I[1653,["298","static/chunks/298-3c091c4962abf707.js","177","static/chunks/app/layout-11d6678eb1825bc4.js"],"Analytics"]
+:HL["/meridian-orbit-space-dealership/_next/static/css/1c489a56f2269813.css","style"]
+:HL["/meridian-orbit-space-dealership/_next/static/css/041ca93efb1963a3.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/meridian-orbit-space-dealership/_next/static/css/1c489a56f2269813.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/meridian-orbit-space-dealership/_next/static/css/041ca93efb1963a3.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"bg-background __variable_4ef934 __variable_f6c731","children":["$","body",null,{"className":"font-sans antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}],["$","$L4",null,{}],["$","$L5",null,{}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lFN-fSSrftdFD-qvMxmI_"}
